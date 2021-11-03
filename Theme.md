@@ -1,1 +1,2 @@
-.
+The place that this map will be located in is a ruin/abandoned castle. The player is basically exploring it and while exploring the player encounters all types of enemies. It seems that the castle/ruin has not been used for quite sometime and everything seems like it is falling or breaking a part.
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(7).png)
