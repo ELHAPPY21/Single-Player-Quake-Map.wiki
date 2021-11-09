@@ -1,5 +1,5 @@
 I came up with areas for my map that each have their own narrative and gameplay purposes.
-# Main area/Lobby
+# Main Entrance/Lobby
 This area is where the player starts their journey. This is the entrance of the castle/ruin where the exit has just collapsed and the player must continue and explore the castle/ruin for another exit.
 # Dungeon
 The player finds stairs going down and when he gets to the end of stairs there's a dungeon. It seems like there could be enemies around any corner and the player is not safe.
