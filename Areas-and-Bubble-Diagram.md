@@ -34,3 +34,4 @@ In this area of the map the player will fight a heavy enemy. There will be picku
 This is the area of the map where the player can finally escape through but it might not be as easy as walking through a door and leaving.
 ## Gameplay 
 In this area of the map the player will be given a lot of health armor and ammo to prepare them for a big fight against 3 heavy's that are blocking the exit of the castle.
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/bubble%20diagram%20-%20Copy%20(1).pdf)
