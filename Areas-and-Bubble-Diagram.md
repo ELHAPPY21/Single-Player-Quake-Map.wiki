@@ -1,4 +1,4 @@
-I came up with areas for my map that each have their own narrative and gameplay purposes.
+I came up with 7 areas for my map that each have their own narrative and gameplay purposes. I then created a bubble diagram to help me conceptualize the basic flow and how the spaces could interconnect.
 # Main Entrance/Lobby
 This area is where the player starts their journey. This is the entrance of the castle/ruin where the exit has just collapsed and the player must continue and explore the castle/ruin for another exit.
 # Dungeon
