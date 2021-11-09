@@ -12,7 +12,7 @@ This area of the map will introduce the swarmers they will pop out at the player
 # 3.Destroyed Library
 ## Narrative
 After finally getting out of the dungeon the player then finds that they are in a destroyed library there is barely any light and it seems like this library hasn't been used in decades.
-##Gameplay
+## Gameplay
  This area will feature melee enemies and swarmers there will be a total of two melee enemies and 4 swarmers there will also be a second floor to this area and pickups will also be found around the area.
 # 4. Dinning Hall
 ## Narrative
