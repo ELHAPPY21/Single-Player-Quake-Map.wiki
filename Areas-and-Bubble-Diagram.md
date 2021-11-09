@@ -35,5 +35,4 @@ This is the area of the map where the player can finally escape through but it m
 ## Gameplay 
 In this area of the map the player will be given a lot of health armor and ammo to prepare them for a big fight against 3 heavy's that are blocking the exit of the castle.
 # Bubble Diagram
-![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/bubble%20diagram%20-%20Copy.vsdx)
-
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/bubble%20diagram%20-%20Copy.pdf)
