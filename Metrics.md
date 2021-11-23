@@ -2,6 +2,7 @@
 1.) The narrowest path That I would like to use is 5 units.
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(173).png)
 2.) The standard doorways are 10 units wide.
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(175).png)
 3.)The height and width of a standard cover in my map will be 
 # Enemy test metrics
 ## Swarmers
