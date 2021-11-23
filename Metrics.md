@@ -1,2 +1,12 @@
 # Player character metrics
 # Enemy test metrics
+## Swarmers
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(169).png)
+The first enemy archetype that I tested were the swarmers these enemies are the most effective when they are in a small enclosed space. There not very strong so being in a small space works best for them and allows for the most damage on players.
+## Ranged
+These enemies are most effective when they are put in an elevated position this allows for them to do the most damage while not taking that much damage from the player.
+## Melee
+These enemies are best suited for close up combat which means putting them in an enclosed space like the swarmers gives them the best advantage over the player.
+## Heavy
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(171).png)
+These enemies are best suited in any environment the enemy that I chose for my heavy was the ogre and he works good in an enclosed space or in an elevated position because of his grenade launcher and melee attacks.
