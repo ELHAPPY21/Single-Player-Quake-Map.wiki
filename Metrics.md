@@ -3,7 +3,8 @@
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(173).png)
 2.) The standard doorways are 10 units wide.
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(175).png)
-3.)The height and width of a standard cover in my map will be 
+3.)The height of my cover will be 5 units and the width of my standard cover will be 4 units.
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(178).png)
 # Enemy test metrics
 ## Swarmers
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(169).png)
