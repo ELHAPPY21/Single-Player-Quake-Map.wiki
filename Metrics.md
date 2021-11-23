@@ -1,10 +1,13 @@
 # Player character metrics
-1.) The narrowest path That I would like to use is 5 units.
+### 1.) The narrowest path That I would like to use is 5 units.
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(173).png)
-2.) The standard doorways are 10 units wide.
+### 2.) The standard doorways are 10 units wide.
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(175).png)
-3.)The height of my cover will be 5 units and the width of my standard cover will be 4 units.
+### 3.)The height of my cover will be 5 units and the width of my standard cover will be 4 units.
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(178).png)
+### 4.) The standard jump will be 2 units tall.
+### 5.) My standard stair height will be 7 units.
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(180).png)
 # Enemy test metrics
 ## Swarmers
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(169).png)
