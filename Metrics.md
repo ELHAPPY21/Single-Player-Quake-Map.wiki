@@ -8,6 +8,8 @@
 ### 4.) The standard jump will be 2 units tall.
 ### 5.) My standard stair height will be 7 units.
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(180).png)
+6.) My basic ceiling height for my rooms/hallways will be 10 units.
+![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(182).png)
 # Enemy test metrics
 ## Swarmers
 ![](https://github.com/ELHAPPY21/Single-Player-Quake-Map/blob/main/Screenshot%20(169).png)
